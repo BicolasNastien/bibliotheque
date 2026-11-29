@@ -8,7 +8,7 @@ Dernière mise à jour : 29/11/2026.
 
 - Livres lus : 0
 - En cours : 0
-- À lire : 0
+- À lire : 1
 - Séries suivies : 0
 
 ## En cours de lecture
@@ -17,7 +17,9 @@ Dernière mise à jour : 29/11/2026.
 
 ## Prochaines lectures
 
-*Rien pour le moment.*
+| Livre | Auteur | Série ou univers | Édition souhaitée |
+|---|---|---|---|
+| [Gagner la guerre](Livres/Gagner%20la%20guerre.md) | Jean-Phillipe Jaworski | Vieux Royaume | Moutons électriques, grand format 2021 ([acheter](https://www.fnac.com/o11392622/Gagner-la-guerre/w-4)) |
 
 ## Lus
 
