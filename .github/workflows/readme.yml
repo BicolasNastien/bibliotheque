@@ -1,0 +1,43 @@
+name: Mettre à jour le README
+
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - README.md
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: readme
+  cancel-in-progress: true
+
+jobs:
+  readme:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Installer PyYAML
+        run: pip install pyyaml
+
+      - name: Générer le README
+        run: python scripts/generer_readme.py
+
+      - name: Committer le README s'il a changé
+        run: |
+          if git diff --quiet README.md; then
+            echo "README inchangé"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "Mise à jour automatique du README"
+          git push

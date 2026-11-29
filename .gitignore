@@ -1,0 +1,14 @@
+# Fichiers d'interface d'Obsidian qui changent à chaque clic
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+
+# Corbeille d'Obsidian
+.trash/
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
