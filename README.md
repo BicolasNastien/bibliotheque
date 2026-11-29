@@ -19,7 +19,7 @@ Dernière mise à jour : 29/11/2026.
 
 | Livre | Auteur | Série ou univers | Édition souhaitée |
 |---|---|---|---|
-| [Gagner la guerre](Livres/Gagner%20la%20guerre.md) | Jean-Phillipe Jaworski | Vieux Royaume | Moutons électriques, grand format 2021 ([acheter](https://www.fnac.com/o11392622/Gagner-la-guerre/w-4)) |
+| [Gagner la guerre](Livres/Gagner%20la%20guerre.md) | Jean-Phillipe Jaworski | [Vieux Royaume](Univers/Vieux%20Royaume.md) | Moutons électriques, grand format 2021 ([acheter](https://www.fnac.com/o11392622/Gagner-la-guerre/w-4)) |
 
 ## Lus
 
@@ -31,7 +31,9 @@ Dernière mise à jour : 29/11/2026.
 
 ## Univers
 
-*Rien pour le moment.*
+| Univers | Auteur | Séries | Livres |
+|---|---|---|---|
+| [Vieux Royaume](Univers/Vieux%20Royaume.md) | Jean-Phillipe Jaworski | 0 | 1 |
 
 ## Listes de lecture
 
